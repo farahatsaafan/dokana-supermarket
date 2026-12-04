@@ -1,3 +1,16 @@
+# 🛒 Dokana — Automated E-Commerce Supermarket & AI Chatbot
+
+> 🌐 **[Live Demo](https://farahatsaafan.github.io/dokana-supermarket/)**
+
+An interactive e-commerce supermarket web application integrated with end-to-end **n8n workflow automation** for order processing, real-time inventory management, and customer support.
+
+### Key Highlights
+- **Interactive Shopping Cart:** Product browsing, quantity/add-on selection, and order confirmation.
+- **Automated Order & Inventory Pipeline (n8n):** Logs orders to **Google Sheets**, deducts stock in real time, and sends instant **Telegram** alerts to the fulfillment team.
+- **Low-Stock Monitoring:** Scheduled daily checks with automated email notifications.
+- **Embedded AI Customer Chatbot:** Answers customer questions directly inside the storefront.
+
+---
 # 🛒 دكانة | Dokana
 
 نظام سوبر ماركت إلكتروني متكامل، يجمع بين واجهة تسوق تفاعلية ونظام أتمتة كامل مبني على **n8n** لإدارة الطلبات والمخزون وخدمة العملاء بدون أي تدخل يدوي.
